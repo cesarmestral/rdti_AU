@@ -56,6 +56,14 @@ anything; the skill's `name` is `rd-tax-incentive-au`.)
 
 ## Use
 
+**Start it with a brief.** Tell it, at minimum, the **project name**, the **income year**, and
+the **Core and Supporting activities** you're claiming with the **keywords/scope** for each —
+these are your own self-assessment and the skill will not invent them. For example:
+
+> We're submitting the Australian R&D Tax Incentive claim for FY 01/07/2025–30/06/2026 for the
+> project "Acme". Core activities: (1) … (2) … (3) …. Supporting activities: (1) Project
+> Management (2) Product Management: … (3) Systems Architecture & Software Engineering: ….
+
 In Claude Code, invoke it (e.g. `/rd-tax-incentive-au`) or just ask to "prepare the R&D Tax
 Incentive claim". It will: scope the income year and your activities, check the government
 guidance for updates, scaffold a per-year output folder, gather and verify evidence from your
@@ -89,6 +97,32 @@ references/
 It is **project-agnostic**: it relies only on files inside this skill plus the target repo's
 own evidence. It works for any number of activities. Python 3 with the standard library only.
 
+## Scope: built for software, open to more
+
+This skill has so far been **developed and tested primarily on a software / AI project**, and
+the eligibility guidance it bundles is the **AusIndustry _Software development_ sector guide**
+plus **ATO TA 2017/5** (the software-specific Core/Supporting split). The general workflow —
+scope the year, gather repo evidence, draft per-activity summaries, generate and validate the
+two CSVs — is sector-agnostic, but the worked examples and the Core/Supporting heuristics lean
+on software.
+
+A natural way to **contribute** is to **generalise it to the other AusIndustry sectors**. Each
+has its own official sector guide; bundling that guidance (and a worked example) under
+`references/guidance/` would let the skill serve those industries too:
+
+- **Agrifood** — the highly integrated value chain spanning the full range of food and
+  beverage related enterprises.
+- **Biotechnology** — the subsectors of life sciences, industrial processing, agricultural and
+  environment.
+- **Built environment** — our human-made surroundings.
+- **Energy** — generation, distribution, storage, transport and emerging technologies.
+- **Manufacturing** — everything from fast-moving consumer goods to aerospace components.
+- **Software development** — critical and impacting all sectors of our economy (the guide
+  bundled here).
+
+Official sector guides:
+https://business.gov.au/grants-and-programs/research-and-development-tax-incentive/sector-guides-for-r-and-d-tax-incentive-applicants
+
 ## Government sources & attribution
 
 The files under `references/guidance/sources/` reproduce Commonwealth of Australia
@@ -113,3 +147,7 @@ the official pages for the authoritative, current text.
 The skill's **own** content (SKILL.md, scripts, and the `references/*` files authored for this
 project) is released under the **MIT Licence** — see [LICENSE](LICENSE). The bundled
 government sources are excepted as noted above.
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=cesarmestral/rdti_AU&type=Date)](https://star-history.com/#cesarmestral/rdti_AU&Date)

@@ -58,11 +58,31 @@ them; the Far Side example gives example responses for the form fields).
 ## Workflow
 
 ### 1. Scope the year and the activities
-Confirm the income year (e.g. 1 July 2026 – 30 June 2027, label `FY2026-27`). **Ask the user
-to provide or confirm the Core and Supporting activities** being claimed: their names and, for
-each Core activity, the single technical unknown it resolves. Do not assume any activities;
-they are project-specific. Keep one technical unknown per Core activity, and do not register a
-whole project or "the platform" as Core (a TA 2017/5 red flag).
+**Start from the user's brief.** The skill must be initialised with a prompt in which the user
+states, at minimum: the **project name**, the **income year**, and the **Core and Supporting
+activities** being claimed, with the **keywords/scope** for each. These are the company's own
+self-assessment; do **not** infer them from the repo alone. If the user has not provided them,
+ask for them in this shape before doing anything else.
+
+Example kickoff prompt (illustrative only; replace with your project's real activities):
+
+> We're submitting the Australian R&D Tax Incentive claim for the financial year
+> 01/07/2025–30/06/2026 for the project "&lt;ProjectName&gt;". Document the eligible Core and
+> Supporting R&D activities.
+>
+> Core activities we're claiming:
+> 1. &lt;name&gt;: &lt;one-line scope and the keywords for the technical unknown it resolves&gt;.
+> 2. &lt;name&gt;: &lt;…&gt;.
+> 3. &lt;name&gt;: &lt;…&gt;.
+>
+> Supporting activities we're claiming:
+> 1. Project Management.
+> 2. Product Management: &lt;keywords, e.g. requirements research, competitive analysis, specs, user interviews&gt;.
+> 3. Systems Architecture & Software Engineering: &lt;keywords: what is built so the Core experiments can be run&gt;.
+
+Then confirm the income year (e.g. 1 July 2026 – 30 June 2027, label `FY2026-27`) and, for each
+Core activity, the single technical unknown it resolves. Keep one technical unknown per Core
+activity, and do not register a whole project or "the platform" as Core (a TA 2017/5 red flag).
 
 ### 2. Check the government guidance for updates
 Fetch each source and compare against the bundled `references/guidance/sources/`:
